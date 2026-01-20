@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+
+/Library
+/Logs
+/ProjectSettings
+/UserSettings
+/Assets/Images
+/Assets/Prefabs
+/Assets/Scenes
+*.asset
